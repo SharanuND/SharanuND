@@ -1,18 +1,17 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17804f,100:0a1226&height=190&section=header&text=Sharanu%20N%20Dibbadamani&fontColor=efeadc&fontSize=40&fontAlignY=40&desc=Firmware%20engineer%20who%20builds.&descColor=e3b05b&descSize=20&descAlignY=62" alt="Sharanu N Dibbadamani. Firmware engineer who builds." width="100%">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Embedded_Systems-17804f?style=for-the-badge" alt="Embedded Systems">
-  <img src="https://img.shields.io/badge/Mobile_App_Development-17804f?style=for-the-badge" alt="Mobile App Development">
-  <img src="https://img.shields.io/badge/Web_Development-17804f?style=for-the-badge" alt="Web Development">
+  <a href="https://github.com/SharanuND"><img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=600&size=24&duration=3000&pause=900&color=E3B05B&center=true&vCenter=true&width=620&height=44&lines=Embedded+Systems;Mobile+App+Development;Web+Development" alt="Embedded Systems, Mobile App Development, Web Development"></a>
 </p>
 
 Embedded Firmware Engineer with 3+ years of experience in embedded software development, microcontrollers, firmware debugging, Bluetooth technologies, RTOS and IoT applications. Passionate about building reliable and efficient embedded solutions.
 
-<p>
-  <a href="https://www.linkedin.com/in/sharanu-dibbadamani/"><img src="https://img.shields.io/badge/LinkedIn-0a1226?style=flat-square&labelColor=e3b05b&label=%20" alt="LinkedIn"></a>
-  <a href="mailto:work.sharanu@gmail.com"><img src="https://img.shields.io/badge/Email-work.sharanu@gmail.com-0a1226?style=flat-square" alt="Email"></a>
-  <a href="https://leetcode.com/u/Sharanu2001/"><img src="https://img.shields.io/badge/LeetCode-Sharanu2001-0a1226?style=flat-square" alt="LeetCode"></a>
-  <a href="https://www.hackerrank.com/profile/sharanudibbadam1"><img src="https://img.shields.io/badge/HackerRank-sharanudibbadam1-0a1226?style=flat-square" alt="HackerRank"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sharanu-dibbadamani/"><img src="https://img.shields.io/badge/LinkedIn-e3b05b?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/Sharanu2001/"><img src="https://img.shields.io/badge/LeetCode-e3b05b?style=for-the-badge" alt="LeetCode"></a>
+  <a href="https://www.hackerrank.com/profile/sharanudibbadam1"><img src="https://img.shields.io/badge/HackerRank-e3b05b?style=for-the-badge" alt="HackerRank"></a>
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=SharanuND&color=17804f&style=flat-square&label=Profile+views" alt="Profile views">
 </p>
 
 ## About
@@ -33,7 +32,11 @@ I have worked with STM32, ESP32, NXP S32K3XX and Cypress/Infineon Bluetooth devi
 
 ## Technical skills
 
-<p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,git,github,gitlab,bitbucket,aws,matlab,flutter,dart&theme=dark" alt="Skills">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/C-17804f?style=flat-square" alt="C">
   <img src="https://img.shields.io/badge/C%2B%2B-17804f?style=flat-square" alt="C++">
   <img src="https://img.shields.io/badge/Python-17804f?style=flat-square" alt="Python">
@@ -51,6 +54,9 @@ I have worked with STM32, ESP32, NXP S32K3XX and Cypress/Infineon Bluetooth devi
   <img src="https://img.shields.io/badge/AWS_IoT_Core-17804f?style=flat-square" alt="AWS IoT Core">
 </p>
 
+<details>
+<summary>Full skills breakdown</summary>
+
 | Area | Technologies |
 |---|---|
 | Programming languages | C, C++, Python |
@@ -62,6 +68,23 @@ I have worked with STM32, ESP32, NXP S32K3XX and Cypress/Infineon Bluetooth devi
 | Development tools | Git, GitHub, GitLab, Bitbucket, SourceTree, TortoiseGit, MATLAB, Simulink |
 | Debugging & testing | JTAG, GDB, Logic Analyzer, Oscilloscope, Docklight, TestLink, Bugzilla |
 | IoT & other tools | AWS IoT Core, SavvyCAN, PEAK CAN View, OBD Emulator, MS Excel |
+
+</details>
+
+## GitHub activity
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SharanuND&show_icons=true&hide_border=true&bg_color=0A1226&title_color=E3B05B&text_color=EFEADC&icon_color=17804F&ring_color=E3B05B&custom_title=GitHub%20stats" alt="GitHub stats">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SharanuND&layout=compact&hide_border=true&bg_color=0A1226&title_color=E3B05B&text_color=EFEADC&custom_title=Top%20languages" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=SharanuND&hide_border=true&background=0A1226&ring=E3B05B&fire=E3B05B&currStreakLabel=EFEADC&sideLabels=8C96AB&currStreakNum=EFEADC&sideNums=EFEADC&dates=8C96AB" alt="GitHub streak">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SharanuND&bg_color=0A1226&color=EFEADC&line=E3B05B&point=17804F&area=true&area_color=17804F&hide_border=true&custom_title=Contribution%20graph" alt="Contribution graph">
+</p>
 
 ## Work experience
 
