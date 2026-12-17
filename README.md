@@ -82,10 +82,6 @@ I have worked with STM32, ESP32, NXP S32K3XX and Cypress/Infineon Bluetooth devi
   <img src="https://streak-stats.demolab.com/?user=SharanuND&hide_border=true&background=0A1226&ring=E3B05B&fire=E3B05B&currStreakLabel=EFEADC&sideLabels=8C96AB&currStreakNum=EFEADC&sideNums=EFEADC&dates=8C96AB" alt="GitHub streak">
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SharanuND&bg_color=0A1226&color=EFEADC&line=E3B05B&point=17804F&area=true&area_color=17804F&hide_border=true&custom_title=Contribution%20graph" alt="Contribution graph">
-</p>
-
 ## Work experience
 
 ### Senior Engineer, Ielektron Technologies Engineering Pvt. Ltd.
