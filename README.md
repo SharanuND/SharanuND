@@ -1,5 +1,10 @@
-**Sup! Am Sharanu**
+### Embedded Firmware Developer
 
-_I write things that machines understand. Humans call it code._
+## 🛠️ Skills
 
-![Profile views](https://komarev.com/ghpvc/?username=SharanuND&label=Profile%20views&color=blue&style=flat)
+- **Languages:** C, Embedded C, C++, Python
+- **Microcontrollers and modules:** STM32, ESP32-C3/S3, NXP S32K3xx, Infineon CYBT
+- **Firmware:** Bare-metal, RTOS, device drivers, firmware architecture, hardware-software integration
+- **Wired protocols:** CAN, UART, SPI, I2C, USB, RS232, RS485
+- **Wireless and IoT:** BLE, BE/EDR(Bluetooth Classic)
+- **Engineering:** Debugging, memory optimization, performance analysis
