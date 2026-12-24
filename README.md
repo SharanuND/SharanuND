@@ -1,6 +1,4 @@
-### Embedded Firmware Developer
-
-## 🛠️ Skills
+### Skills
 
 - **Languages:** C, Embedded C, C++, Python
 - **Microcontrollers and modules:** STM32, ESP32-C3/S3, NXP S32K3xx, Infineon CYBT
